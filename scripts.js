@@ -163,7 +163,7 @@ function createPublicationElement(publication, index = 0) {
   pubItem.className = 'publication-item';
   pubItem.dataset.selected = publication.selected;
 
-  const primaryUrl = publication.links?.project || publication.links?.arxiv ||
+  const primaryUrl = publication.links?.openreview || publication.links?.project || publication.links?.arxiv ||
     publication.links?.pdf || publication.links?.journal;
   const isVideo = /\.(mp4|webm|ogg|mov)$/i.test(publication.thumbnail);
   const previewUrl = isVideo ? (publication.links?.video || publication.thumbnail) : primaryUrl;
@@ -265,6 +265,7 @@ function createPublicationElement(publication, index = 0) {
 
     const linkTypes = [
       ['pdf', '[PDF]', 'PDF'],
+      ['openreview', '[OpenReview]', 'OpenReview workshop paper'],
       ['arxiv', '[arXiv]', 'arXiv page'],
       ['journal', '[Journal]', 'Journal version'],
       ['code', '[Code]', 'Code'],
