@@ -1,7 +1,7 @@
 {
   "publications": [
     {
-      "title": "EMBODIEDSWE: Coding Agents for Long Horizon Dexterous Robotics",
+      "title": "EmbodiedSWE: Coding Agents for Long-Horizon Dexterous Robotics",
       "authors": [
         "Yilang Liu",
         "Zeyu Shen",
@@ -24,50 +24,18 @@
         "Canwen Xu"
       ],
       "venue": "CoRL 2026 Workshop on Agentic Robotics",
-      "thumbnail": "images/embodiedswe_overview.jpg",
+      "thumbnail": "images/embodiedswe_overview.mp4",
       "selected": 1,
       "award": "Best Paper Award",
       "links": {
         "pdf": "https://openreview.net/pdf?id=3c1CfvfHa7",
         "openreview": "https://openreview.net/forum?id=3c1CfvfHa7",
-        "project": "https://embodiedswe.github.io/"
-      },
-      "summary": "Workshop version of EmbodiedSWE, with Yilang Liu as first author."
-    },
-    {
-      "title": "EmbodiedSWE: Coding Agents for Long-Horizon Dexterous Robotics",
-      "authors": [
-        "Zeyu Shen*",
-        "Haoxiang You*",
-        "Yilang Liu*",
-        "Zhicheng Zheng",
-        "Lihan Zha",
-        "Kashu Yamazaki",
-        "Mingtong Zhang",
-        "Suning Huang",
-        "Jiankai Sun",
-        "Qianzhong Chen",
-        "Lucy He",
-        "Haoran Chang",
-        "Dhruv Shah",
-        "Mac Schwager",
-        "Katerina Fragkiadaki",
-        "Peter Henderson",
-        "Ian Abraham",
-        "Canwen Xu"
-      ],
-      "venue": "Under review, 2026",
-      "thumbnail": "images/embodiedswe_overview.mp4",
-      "poster": "images/embodiedswe_overview.jpg",
-      "selected": 1,
-      "award": "",
-      "links": {
-        "pdf": "https://arxiv.org/pdf/2609.27308",
         "arxiv": "https://arxiv.org/abs/2609.27308",
         "project": "https://embodiedswe.github.io/",
         "video": "images/embodiedswe_overview.mp4"
       },
-      "summary": "Coding agents solve long-horizon robotics tasks and generate demonstrations for vision-language-action policies."
+      "summary": "Coding agents solve long-horizon robotics tasks and generate demonstrations for vision-language-action policies.",
+      "poster": "images/embodiedswe_overview.jpg"
     },
     {
       "title": "Accelerating Visual Policy Learning with Sampling-Based Model Predictive Control",
