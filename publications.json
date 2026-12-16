@@ -1,6 +1,32 @@
 {
   "publications": [
     {
+      "title": "Super Visual Mimic: Learning Perceptive Humanoid Control in Hours",
+      "authors": [
+        "Yilang Liu*",
+        "Haoxiang You*",
+        "Xihang Yu",
+        "Eric Yang Yu",
+        "Yandong Ji",
+        "Songyuan Zhang",
+        "Chuchu Fan",
+        "Ian Abraham"
+      ],
+      "venue": "arXiv preprint, 2026",
+      "thumbnail": "images/supervisualmimic_overview.mp4",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2612.23596",
+        "arxiv": "https://arxiv.org/abs/2612.23596",
+        "code": "https://github.com/SuperVisualMimic/SuperVisualMimic",
+        "project": "https://supervisualmimic.github.io/",
+        "video": "images/supervisualmimic_overview.mp4"
+      },
+      "poster": "images/supervisualmimic_overview.jpg",
+      "summary": "A terrain-aware differentiable world model trains vision-based humanoid parkour controllers in a single stage, within hours on one GPU."
+    },
+    {
       "title": "EmbodiedSWE: Coding Agents for Long-Horizon Dexterous Robotics",
       "authors": [
         "Yilang Liu",
