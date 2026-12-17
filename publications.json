@@ -29,9 +29,9 @@
     {
       "title": "EmbodiedSWE: Coding Agents for Long-Horizon Dexterous Robotics",
       "authors": [
-        "Yilang Liu",
-        "Zeyu Shen",
-        "Haoxiang You",
+        "Yilang Liu*",
+        "Zeyu Shen*",
+        "Haoxiang You*",
         "Zhicheng Zheng",
         "Lihan Zha",
         "Kashu Yamazaki",
@@ -49,14 +49,14 @@
         "Ian Abraham",
         "Canwen Xu"
       ],
-      "venue": "CoRL 2026 Workshop on Agentic Robotics",
+      "venue": "ICLR 2027",
       "thumbnail": "images/embodiedswe_overview.mp4",
       "selected": 1,
-      "award": "Best Paper Award",
+      "award": "CoRL 2026 Workshop Best Paper Award",
       "links": {
-        "pdf": "https://openreview.net/pdf?id=3c1CfvfHa7",
-        "openreview": "https://openreview.net/forum?id=3c1CfvfHa7",
+        "pdf": "https://arxiv.org/pdf/2609.27308",
         "arxiv": "https://arxiv.org/abs/2609.27308",
+        "workshop": "https://openreview.net/forum?id=3c1CfvfHa7",
         "project": "https://embodiedswe.github.io/",
         "video": "images/embodiedswe_overview.mp4"
       },

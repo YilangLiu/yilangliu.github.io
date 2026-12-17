@@ -299,7 +299,7 @@ button:focus-visible {
   border-radius: 4px;
   display: inline-block;
   box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-  white-space: nowrap;
+  text-wrap: balance;
   animation: pulse 2s 3;
 }
 
@@ -353,10 +353,14 @@ button:focus-visible {
   line-height: 1.6;
 }
 
+.news-list time,
+.news-list strong {
+  white-space: nowrap;
+}
+
 .news-list time {
   color: var(--text-secondary);
   font-size: 0.85rem;
-  white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 

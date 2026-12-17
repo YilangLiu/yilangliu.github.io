@@ -265,8 +265,9 @@ function createPublicationElement(publication, index = 0) {
 
     const linkTypes = [
       ['pdf', '[PDF]', 'PDF'],
-      ['openreview', '[OpenReview]', 'OpenReview workshop paper'],
+      ['openreview', '[OpenReview]', 'OpenReview paper'],
       ['arxiv', '[arXiv]', 'arXiv page'],
+      ['workshop', '[Workshop]', 'Workshop paper on OpenReview'],
       ['journal', '[Journal]', 'Journal version'],
       ['code', '[Code]', 'Code'],
       ['project', '[Project Page]', 'Project page'],
